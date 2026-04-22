@@ -1,0 +1,3 @@
+5.8895978,2026-04-22 20:28:43,,,Start Log,
+5.8779048,2026-04-22 20:34:19,,,Start Log,
+8.3113354,2026-04-22 20:34:21,Debug Server\AppMgr,EHL Case,Error 1013 occurred at Invoke Node in Application Manager.lvclass:Workers 4.0 Debug Server EXE Launcher.vi->Application Manager.lvclass:Main.vi:4140001->Debug Server.lvclass:Main.vi:4140001->Launcher - Debug Server.vi:1190003->Launcher - Debug Server.vi.ACBRProxyCaller.FA40000D        Possible reason(s):      LabVIEW: (Hex 0x3F5) Cannot load front panel.      The front panel for C:\Users\Peter Scarfe\Desktop\Workers-Debug-Server\Workers 5.0\Debug Server 5.1\builds\Workers 5.1 - Debug Server.exe\Workers\Debug Server\Workers 4.0 Debug Server EXE Launcher.vi could not be loaded but is required by this property or method.,

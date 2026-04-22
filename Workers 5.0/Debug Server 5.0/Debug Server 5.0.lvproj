@@ -48,6 +48,7 @@
 			<Item Name="Message Log.lvclass" Type="LVClass" URL="../Workers/Message Log/Message Log.lvclass"/>
 			<Item Name="Settings.lvclass" Type="LVClass" URL="../Workers/Settings/Settings.lvclass"/>
 		</Item>
+		<Item Name="Debug Server 5.1 Icon.ico" Type="Document" URL="../Debug Server 5.1 Icon.ico"/>
 		<Item Name="Launcher - Debug Server.vi" Type="VI" URL="../Launchers/Launcher - Debug Server.vi"/>
 		<Item Name="Workers Debug Server.ini" Type="Document" URL="../Workers/Settings/Workers Debug Server.ini"/>
 		<Item Name="Dependencies" Type="Dependencies">
@@ -125,34 +126,33 @@
 			</Item>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
-			<Item Name="Debug Server 5.0" Type="EXE">
+			<Item Name="Debug Server 5.1" Type="EXE">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
 				<Property Name="App_INI_aliasGUID" Type="Str">{677C7ABC-019B-4372-B695-0F76B73CF40D}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{400D8B68-4CF4-44F1-9E56-F91C7D119ACA}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{506ABB0D-1007-481C-A843-124DC13B2784}</Property>
-				<Property Name="Bld_buildSpecName" Type="Str">Debug Server 5.0</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">Debug Server 5.1</Property>
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../builds</Property>
-				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../Debug Server 5.1/builds</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_postActionVIID" Type="Ref">/My Computer/Workers/Debug Server.lvclass/Support/Configuration/Post-Build Action.vi</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{E4AC9785-46A2-4B10-A567-97083BD0D8C5}</Property>
-				<Property Name="Bld_version.build" Type="Int">3</Property>
+				<Property Name="Bld_version.build" Type="Int">5</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
-				<Property Name="Destination[0].destName" Type="Str">Workers 5.0 - Debug Server.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../builds/Workers 5.0 - Debug Server.exe</Property>
-				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
+				<Property Name="Destination[0].destName" Type="Str">Workers 5.1 - Debug Server.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../Debug Server 5.1/builds/Workers 5.1 - Debug Server.exe</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
 				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
-				<Property Name="Destination[1].path" Type="Path">../builds/data</Property>
-				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
+				<Property Name="Destination[1].path" Type="Path">../Debug Server 5.1/builds/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{FF9218C5-83F0-402E-B30C-4F9918AB8575}</Property>
+				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Debug Server 5.1 Icon.ico</Property>
+				<Property Name="Source[0].itemID" Type="Str">{5FE5C691-7E95-41FF-91F8-2BE71B10D322}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Launchers/Debug Server Launcher.vi</Property>
@@ -160,12 +160,12 @@
 				<Property Name="Source[1].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">2</Property>
 				<Property Name="TgtF_companyName" Type="Str">Scarfe Controls</Property>
-				<Property Name="TgtF_fileDescription" Type="Str">Debug Server 5.0</Property>
-				<Property Name="TgtF_internalName" Type="Str">Workers 5.0 - Debug Server</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2024 Scarfe Controls</Property>
-				<Property Name="TgtF_productName" Type="Str">Debug Server 5.0</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">Workers Debug Server 5.1</Property>
+				<Property Name="TgtF_internalName" Type="Str">Workers 5.1 - Debug Server</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2026 Scarfe Controls</Property>
+				<Property Name="TgtF_productName" Type="Str">Debug Server 5.1</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{E545D77A-1CD3-4F27-AE05-89411A55DF63}</Property>
-				<Property Name="TgtF_targetfileName" Type="Str">Workers 5.0 - Debug Server.exe</Property>
+				<Property Name="TgtF_targetfileName" Type="Str">Workers 5.1 - Debug Server.exe</Property>
 				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>

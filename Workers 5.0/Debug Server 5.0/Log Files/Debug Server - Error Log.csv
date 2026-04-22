@@ -96,3 +96,8 @@
 255806.2093425,2026-04-22 16:05:57,,,Start Log,
 257109.6158403,2026-04-22 16:27:40,,,Start Log,
 257122.3166096,2026-04-22 16:27:53,,,Start Log,
+257455.3028188,2026-04-22 16:33:26,Debug Server\TCPServer\TCP Listener,Listen for Connections,Error 66 occurred at TCP Wait On Listener in DS TCP Server.lvlib:DS TCP Listener.lvclass:Main.vi:4140001->DS TCP Server.lvlib:DS TCP Server.lvclass:Main.vi:4140001->Debug Server.lvclass:Main.vi:4140001->Launcher - Debug Server.vi:1190003->Launcher - Debug Server.vi.ACBRProxyCaller.3100012        Possible reason(s):      LabVIEW:  The network connection was closed by the peer. If you are using the Open VI Reference function on a remote VI Server connection, verify that the machine is allowed access by selecting Tools>>Options>>VI Server on the server side.,
+257455.3036575,2026-04-22 16:33:26,,,End Log,
+257494.4064798,2026-04-22 16:34:05,,,Start Log,
+271219.9018377,2026-04-22 20:22:51,Debug Server\TCPServer\TCP Listener,Listen for Connections,Error 66 occurred at TCP Wait On Listener in DS TCP Server.lvlib:DS TCP Listener.lvclass:Main.vi:4140001->DS TCP Server.lvlib:DS TCP Server.lvclass:Main.vi:4140001->Debug Server.lvclass:Main.vi:4140001->Launcher - Debug Server.vi:1190003->Launcher - Debug Server.vi.ACBRProxyCaller.28100285        Possible reason(s):      LabVIEW:  The network connection was closed by the peer. If you are using the Open VI Reference function on a remote VI Server connection, verify that the machine is allowed access by selecting Tools>>Options>>VI Server on the server side.,
+271219.9044695,2026-04-22 20:22:51,,,End Log,
