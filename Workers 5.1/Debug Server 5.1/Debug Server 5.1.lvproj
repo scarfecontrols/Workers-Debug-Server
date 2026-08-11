@@ -48,7 +48,6 @@
 			<Item Name="Message Log.lvclass" Type="LVClass" URL="../Workers/Message Log/Message Log.lvclass"/>
 			<Item Name="Settings.lvclass" Type="LVClass" URL="../Workers/Settings/Settings.lvclass"/>
 		</Item>
-		<Item Name="Debug Server 5.1 Icon.ico" Type="Document" URL="../Debug Server 5.1 Icon.ico"/>
 		<Item Name="Launcher - Debug Server.vi" Type="VI" URL="../Launchers/Launcher - Debug Server.vi"/>
 		<Item Name="Workers Debug Server.ini" Type="Document" URL="../Workers/Settings/Workers Debug Server.ini"/>
 		<Item Name="Dependencies" Type="Dependencies">
@@ -137,22 +136,24 @@
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../Debug Server 5.1/builds</Property>
-				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_postActionVIID" Type="Ref">/My Computer/Workers/Debug Server.lvclass/Support/Configuration/Post-Build Action.vi</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{E4AC9785-46A2-4B10-A567-97083BD0D8C5}</Property>
-				<Property Name="Bld_version.build" Type="Int">5</Property>
+				<Property Name="Bld_version.build" Type="Int">6</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Workers 5.1 - Debug Server.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../Debug Server 5.1/builds/Workers 5.1 - Debug Server.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../builds/Workers 5.1 - Debug Server.exe</Property>
+				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
 				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
-				<Property Name="Destination[1].path" Type="Path">../Debug Server 5.1/builds/data</Property>
+				<Property Name="Destination[1].path" Type="Path">../builds/data</Property>
+				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Debug Server 5.1 Icon.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{5FE5C691-7E95-41FF-91F8-2BE71B10D322}</Property>
+				<Property Name="Exe_iconItemID" Type="Ref"></Property>
+				<Property Name="Source[0].itemID" Type="Str">{6708347F-9315-42E8-A661-1BA232327B9D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Launchers/Debug Server Launcher.vi</Property>
