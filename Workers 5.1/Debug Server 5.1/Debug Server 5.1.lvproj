@@ -141,7 +141,7 @@
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_postActionVIID" Type="Ref">/My Computer/Workers/Debug Server.lvclass/Support/Configuration/Post-Build Action.vi</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{E4AC9785-46A2-4B10-A567-97083BD0D8C5}</Property>
-				<Property Name="Bld_version.build" Type="Int">6</Property>
+				<Property Name="Bld_version.build" Type="Int">7</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Workers 5.1 - Debug Server.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/Workers 5.1 - Debug Server.exe</Property>
@@ -152,7 +152,7 @@
 				<Property Name="Destination[1].path" Type="Path">../builds/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Exe_iconItemID" Type="Ref"></Property>
+				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Workers/Debug Server.lvclass/Support/Icon/Debug Server Icon.ico</Property>
 				<Property Name="Source[0].itemID" Type="Str">{6708347F-9315-42E8-A661-1BA232327B9D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
